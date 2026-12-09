@@ -468,32 +468,60 @@ p {
 }
 
 /* ENUNCIADO: Testimonios y carrusel sin JS.
-   El desplazamiento horizontal se controla con enlaces ancla y scroll-snap. */
+   CSS Grid + Scroll Snap + navegación mediante anclas. */
+
+
 .testimonial-track {
     display: grid;
-    grid-auto-columns: minmax(85%, 1fr);
+
+    /* Coloca las tarjetas horizontalmente */
     grid-auto-flow: column;
+
+    /* Cada testimonio ocupa todo el espacio visible */
+    grid-auto-columns: 100%;
+
     gap: 1rem;
+
+    /* Permite desplazamiento horizontal */
     overflow-x: auto;
-    padding-bottom: 1rem;
+
+    /* Activa el desplazamiento suave */
+    scroll-behavior: smooth;
+
+    /* Hace que cada tarjeta encaje al desplazarse */
     scroll-snap-type: x mandatory;
+
+    padding-bottom: 1rem;
+
     scrollbar-color: var(--color-accent) var(--color-surface);
 }
+
+/* Diseño individual de cada testimonio */
 
 .testimonial-card {
     min-width: 0;
     padding: 1.7rem;
+
     border: 1px solid #30394b;
     border-radius: var(--radius-card);
+
     background: var(--color-surface);
+
+    /* Cada tarjeta funciona como una diapositiva */
     scroll-snap-align: start;
 }
 
+/* Texto del testimonio */
+
 .testimonial-card__quote {
     min-height: 7rem;
+    margin: 0 0 1.5rem;
+
     color: var(--color-text);
     font-size: 1.05rem;
 }
+
+/* Información de la persona */
 
 .testimonial-card__person {
     display: flex;
@@ -504,6 +532,7 @@ p {
 .testimonial-card__person img {
     width: 3rem;
     height: 3rem;
+
     border-radius: 50%;
     object-fit: cover;
 }
@@ -518,19 +547,27 @@ p {
     font-size: 0.78rem;
 }
 
+/* Indicadores circulares */
+
 .carousel-indicators {
     display: flex;
     justify-content: center;
     gap: 0.65rem;
+
     margin-top: 1.5rem;
 }
 
 .carousel-indicators a {
-    width: 0.7rem;
-    height: 0.7rem;
+    display: block;
+
+    width: 0.8rem;
+    height: 0.8rem;
+
     border: 1px solid var(--color-accent);
     border-radius: 50%;
+
     background: transparent;
+    transition: background 180ms ease;
 }
 
 .carousel-indicators a:hover,
@@ -644,11 +681,6 @@ summary:focus-visible {
 
     .service-grid {
         grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-
-    .testimonial-track {
-        grid-auto-columns: calc((100% - 2rem) / 3);
-        overflow-x: visible;
     }
 
     .testimonial-card__quote {

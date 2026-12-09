@@ -111,16 +111,16 @@ El formulario de correo utiliza validación HTML nativa. El proyecto no tiene ba
 
 ## Uso de IA
 
-Consultar `PROMPTS.md` para la declaración del uso puntual de IA. La implementación, adaptación, validación y defensa del código deben ser realizadas y comprendidas por el estudiante.
+Declaro que hice uso de la IA, para ver los casos de uso favor consultar 'PROMPTS.md'. La implementación, adaptación, validación y defensa del código sera realizadas y comprendidas por el estudiante.
 
 ## Retos encontrados
 
-Completar con los retos reales, cómo se diagnosticaron y cómo se resolvieron.
+Complete todod los retos reales menos los opcionales de Tailwind y Bootstrap, en los archivos 'index.html' y 'styles.css' se diagnosticaron y se inclyo en el texto al inicio de casa sesion cómo se resolvieron.
 
 
 ## Secciones de la landing page
 
-La página está construida en un solo archivo HTML y se divide en diferentes secciones para organizar la información y facilitar la navegación.
+La página está construida en un solo archivo HTML y se divide en diferentes secciones para organizar la información y facilitar la comprension y navegación.
 
 ### 1. Encabezado — Header (`#home`)
 
@@ -238,7 +238,7 @@ Esto permite mantener toda la información dentro de un único archivo `index.ht
 
 El diseño visual de Valhalla utiliza una apariencia moderna y tecnológica, con fondos oscuros, elementos destacados en color lima y una tipografía clara.
 
-Los estilos principales están definidos en `css/styles.css`, utilizando variables CSS para mantener la consistencia visual.
+Los estilos principales están definidos en 'css/styles.css', utilizando variables CSS para mantener la consistencia visual.
 
 ### 1. Organización con Flexbox
 
@@ -337,3 +337,9 @@ Para esta revisión se puede utilizar el validador oficial del W3C:
 https://validator.w3.org/
 
 La validación permite identificar errores de estructura, etiquetas mal utilizadas y problemas que deben corregirse antes de publicar el proyecto.
+
+## Correccion de errores y modificacion del carrusel
+
+Se corrigieron algunos errores buscados minuciosamente y con ayuda de mis notas y plantillas
+
+Se corrigio el carrusel con ayuda de la IA
