@@ -230,3 +230,59 @@ Cada enlace utiliza el atributo `href` con el identificador de la sección corre
 
 Esto permite mantener toda la información dentro de un único archivo `index.html`, cumpliendo la condición de una landing page de una sola página.
 
+## Sistema de diseño y estilos responsive
+
+El diseño visual de Valhalla utiliza una apariencia moderna y tecnológica, con fondos oscuros, elementos destacados en color lima y una tipografía clara.
+
+Los estilos principales están definidos en `css/styles.css`, utilizando variables CSS para mantener la consistencia visual.
+
+### 1. Organización con Flexbox
+
+Flexbox se utiliza para organizar elementos en una dimensión, ya sea horizontal o vertical.
+
+Se aplica principalmente en:
+
+- Encabezado y navegación.
+- Grupos de botones.
+- Distribución de elementos dentro de tarjetas.
+- Alineación de contenido.
+- Elementos del pie de página.
+
+Propiedades utilizadas:
+
+- `display: flex`
+- `justify-content`
+- `align-items`
+- `gap`
+- `flex-direction`
+- `flex-wrap`
+
+### 2. Organización con CSS Grid
+
+CSS Grid se utiliza para distribuir elementos en filas y columnas.
+
+Se aplica principalmente en las secciones que necesitan organizar varias tarjetas o bloques de contenido.
+
+Entre sus propiedades se encuentran:
+
+- `display: grid`
+- `grid-template-columns`
+- `gap`
+- `align-items`
+
+Esto permite adaptar la distribución de los elementos según el espacio disponible.
+
+
+### 3. Estados e interacciones visuales
+
+Se utilizan pseudoclases y transiciones CSS para mejorar la experiencia de navegación.
+
+Entre ellas:
+
+- `:hover`: cambia la apariencia de los elementos cuando el usuario pasa el cursor.
+- `:focus-visible`: permite identificar visualmente el elemento que recibe el foco mediante el teclado.
+- `:invalid`: permite identificar valores que no cumplen la validación del formulario.
+- `transition`: suaviza determinados cambios visuales.
+
+También se utiliza `scroll-snap` en la sección de testimonios para facilitar el desplazamiento entre tarjetas.
+

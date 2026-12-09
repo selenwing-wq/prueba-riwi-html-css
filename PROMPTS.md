@@ -11,7 +11,7 @@ Completar con transparencia según las herramientas realmente utilizadas y las r
 Registrar aquí los prompts reales que se hayan utilizado. No declarar prompts que no se hayan enviado.
 
 1. https://chatgpt.com/c/6b19b465-ac34-83e9-a5a1-e88dc3a12ef3 ayudame por favor explicandome el codigo para crear un carrusel en HTML
-2. 
+2. https://chatgpt.com/c/6b19ba02-3354-83e8-a6f9-e47a3889b07e ayudame por favor explicandome como aplicar flexcube y grid en tarjetas de CSS
 
 ## Verificación y responsabilidad
 - Revisé y adapté el código manualmente.
