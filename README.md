@@ -112,3 +112,120 @@ Consultar `PROMPTS.md` para la declaración del uso puntual de IA. La implementa
 ## Retos encontrados
 
 Completar con los retos reales, cómo se diagnosticaron y cómo se resolvieron.
+
+
+## Secciones de la landing page
+
+La página está construida en un solo archivo HTML y se divide en diferentes secciones para organizar la información y facilitar la navegación.
+
+### 1. Encabezado — Header (`#home`)
+
+Es la parte superior de la página.
+
+Contiene:
+
+- El logotipo de texto Valhalla.
+- El menú de navegación.
+- Los enlaces para ir a las diferentes secciones.
+
+Los enlaces utilizan identificadores internos (`href="#id"`), permitiendo navegar sin crear otras páginas HTML.
+
+### 2. Sección principal — Hero
+
+Es la primera sección que encuentra el visitante y presenta la propuesta de valor de Valhalla.
+
+Contiene:
+
+- Un título principal (`h1`) con una parte destacada en color lima.
+- Una descripción de los servicios de la empresa.
+- Un formulario con campo de correo electrónico.
+- Un botón llamado "Suscribirme".
+- Un elemento gráfico decorativo relacionado con la revisión de software.
+
+El campo de correo utiliza `type="email"` y `required` para aprovechar la validación nativa del navegador.
+
+**Nota:** el formulario es demostrativo. No almacena ni envía información a un servidor porque el proyecto no tiene backend.
+
+### 3. Sección Nosotros (`#about`)
+
+Presenta información general sobre Valhalla y su propósito.
+
+Contiene:
+
+- Una imagen representativa del equipo.
+- Un título sobre la importancia del software seguro.
+- Una descripción de la empresa.
+- Un enlace para conocer los servicios.
+
+Esta sección utiliza una distribución visual que combina imagen y texto.
+
+### 4. Sección Servicios (`#services`)
+
+Presenta los principales servicios que ofrece Valhalla mediante tarjetas.
+
+Se incluyen tres servicios:
+
+- **Auditoría de código:** revisión de la calidad del código e identificación de oportunidades de mejora.
+- **Evaluación de seguridad:** identificación de riesgos que pueden afectar la seguridad del producto.
+- **Calidad de software:** recomendaciones para fortalecer la confiabilidad del software.
+
+Cada servicio se presenta mediante una tarjeta independiente con un enlace hacia la sección de preguntas frecuentes.
+
+### 5. Preguntas frecuentes — FAQ (`#faq`)
+
+Esta sección responde algunas dudas que pueden tener los visitantes sobre los servicios de Valhalla.
+
+Se implementa mediante las etiquetas HTML `<details>` y `<summary>`.
+
+Estas etiquetas permiten mostrar y ocultar las respuestas utilizando las funcionalidades nativas del navegador, sin necesidad de JavaScript.
+
+### 6. Sección Testimonios (`#testimonials`)
+
+Presenta tres tarjetas con testimonios de ejemplo relacionados con la calidad, la seguridad y la confiabilidad del software.
+
+Cada tarjeta utiliza un elemento `<article>` y tiene un identificador propio:
+
+- `#testimonial-1`
+- `#testimonial-2`
+- `#testimonial-3`
+
+La navegación entre testimonios se realiza mediante tres indicadores circulares que enlazan directamente con cada tarjeta.
+
+El desplazamiento horizontal y el comportamiento visual se implementan con CSS, utilizando `scroll-snap`, sin JavaScript.
+
+### 7. Sección Precios (`#pricing`) — Plus A
+
+Es una sección adicional desarrollada con Tailwind CSS v3 mediante CDN.
+
+Presenta tres planes de servicio:
+
+| Plan | Precio mensual |
+|---|---:|
+| Básico | 40 USD |
+| Pro | 70 USD |
+| Empresa | 110 USD |
+
+Cada plan incluye tres beneficios y un botón que dirige a la sección de preguntas frecuentes (`#faq`).
+
+El plan Pro se diferencia visualmente mediante un borde destacado y la etiqueta "Más popular".
+
+La distribución utiliza clases de Tailwind para organizar las tarjetas en una columna en dispositivos pequeños y en tres columnas en pantallas medianas o grandes.
+
+### 8. Pie de página — Footer
+
+Es la sección final de la página.
+
+Contiene:
+
+- El logotipo de Valhalla.
+- El texto de derechos reservados: `© 2026 Valhalla. Todos los derechos reservados.`
+- Enlaces a Nosotros, Servicios y Testimonios.
+- Un enlace "Volver arriba ↑" que dirige al identificador `#home`.
+
+### Navegación entre secciones
+
+La navegación se realiza mediante enlaces internos de HTML.
+
+Cada enlace utiliza el atributo `href` con el identificador de la sección correspondiente.
+
+Esto permite mantener toda la información dentro de un único archivo `index.html`, cumpliendo la condición de una landing page de una sola página.

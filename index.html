@@ -30,9 +30,183 @@
                     <li><a href="#services">Servicios</a></li>
                     <li><a href="#faq">Preguntas</a></li>
                     <li><a href="#testimonials">Testimonios</a></li>
-                    <!-- PLUS A: mostrar este enlace si incluyes la sección #pricing. -->
                     <li><a href="#pricing">Precios</a></li>
                 </ul>
             </nav>
         </div>
     </header>
+
+    <!-- ENUNCIADO: Contenido de la landing, punto 2: Hero.
+            H1 y texto oficial. Formulario visual con validación HTML nativa; no hay backend. -->
+        <section class="hero section-shell" aria-labelledby="hero-title">
+            <div class="hero__content">
+                <p class="eyebrow">Calidad y seguridad de software</p>
+                <h1 id="hero-title">
+                    <span class="text-accent">Soluciones inteligentes para hacer crecer</span>
+                    tu negocio en línea
+                </h1>
+                <p class="hero__description">
+                    Auditamos tu código, detectamos riesgos antes de que lleguen a producción
+                    y te ayudamos a lanzar software confiable.
+                </p>
+
+                <form class="subscribe-form" action="" method="get">
+                    <label class="visually-hidden" for="hero-email">Correo electrónico</label>
+                    <input
+                        id="hero-email"
+                        name="email"
+                        type="email"
+                        placeholder="Tu correo electrónico"
+                        autocomplete="email"
+                        required
+                    >
+                    <button type="submit" class="button button--accent">Suscribirme</button>
+                </form>
+                <p class="form-note">Déjanos tu correo para conocer más sobre nuestros servicios.</p>
+            </div>
+
+            <div class="hero__visual" aria-hidden="true">
+                <div class="hero-orbit hero-orbit--one"></div>
+                <div class="hero-orbit hero-orbit--two"></div>
+                <div class="hero-panel">
+                    <span class="hero-panel__dot"></span>
+                    <span class="hero-panel__dot"></span>
+                    <span class="hero-panel__dot"></span>
+                    <div class="hero-panel__line hero-panel__line--long"></div>
+                    <div class="hero-panel__line"></div>
+                    <div class="hero-panel__status"><span></span> Código bajo revisión</div>
+                    <div class="hero-panel__score">98<span>/100</span></div>
+                    <p>Índice de confiabilidad</p>
+                </div>
+            </div>
+        </section>
+
+    <main>
+
+    <!-- ENUNCIADO: Menú oficial incluye Nosotros (#about).
+            El documento no proporciona copy específico para este bloque; reemplaza el texto de apoyo
+            con el contenido literal del Anexo A si tu versión completa lo incluye. -->
+        <section class="about section-shell" id="about" aria-labelledby="about-title">
+            <div class="about__image-wrap">
+                <img
+                    src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=80"
+                    alt="Equipo de profesionales colaborando frente a un computador"
+                    class="about__image"
+                    loading="lazy"
+                >
+                <div class="about__image-label">Software confiable, negocios más fuertes.</div>
+            </div>
+            <div class="about__content">
+                <p class="eyebrow">Nosotros</p>
+                <h2 id="about-title">La confianza empieza con un software seguro.</h2>
+                <p>
+                    Somos un equipo enfocado en la calidad y la seguridad del software.
+                    Acompañamos a pequeñas y medianas empresas para identificar riesgos,
+                    mejorar sus procesos y construir productos digitales confiables.
+                </p>
+                <a class="text-link" href="#services">Conoce nuestros servicios <span aria-hidden="true">→</span></a>
+            </div>
+        </section>
+
+        <!-- ENUNCIADO: Menú oficial incluye Servicios (#services).
+            El DOCX recibido no contiene el detalle de los textos de esta sección; estos son textos
+            de práctica editables, NO textos oficiales del enunciado. -->
+        <section class="services section-shell" id="services" aria-labelledby="services-title">
+            <div class="section-heading">
+                <p class="eyebrow">Servicios</p>
+                <h2 id="services-title">Preparamos tu software para crecer.</h2>
+                <p>Servicios de práctica basados en la descripción general de Valhalla.</p>
+            </div>
+
+            <div class="service-grid">
+                <article class="service-card">
+                    <div class="service-card__icon" aria-hidden="true">01</div>
+                    <h3>Auditoría de código</h3>
+                    <p>Revisamos la calidad del código para detectar oportunidades de mejora.</p>
+                    <a href="#faq" class="text-link">Conocer más <span aria-hidden="true">→</span></a>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-card__icon" aria-hidden="true">02</div>
+                    <h3>Evaluación de seguridad</h3>
+                    <p>Identificamos riesgos que pueden afectar la seguridad de tu producto.</p>
+                    <a href="#faq" class="text-link">Conocer más <span aria-hidden="true">→</span></a>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-card__icon" aria-hidden="true">03</div>
+                    <h3>Calidad de software</h3>
+                    <p>Te ayudamos a fortalecer la confiabilidad antes de llegar a producción.</p>
+                    <a href="#faq" class="text-link">Conocer más <span aria-hidden="true">→</span></a>
+                </article>
+            </div>
+        </section>
+
+        <!-- ENUNCIADO: Menú oficial incluye Preguntas (#faq).
+            El texto detallado de preguntas no aparece en el DOCX recibido; preguntas de práctica. -->
+        <section class="faq section-shell" id="faq" aria-labelledby="faq-title">
+            <div class="section-heading">
+                <p class="eyebrow">Preguntas frecuentes</p>
+                <h2 id="faq-title">Resolvemos tus dudas.</h2>
+            </div>
+
+            <div class="faq-list">
+                <details class="faq-item">
+                    <summary>¿Qué hace Valhalla?</summary>
+                    <p>Audita la calidad y la seguridad del software de pequeñas y medianas empresas.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>¿Cuándo debería auditar mi software?</summary>
+                    <p>Es recomendable revisar la calidad y los riesgos antes de publicar cambios importantes en producción.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>¿Valhalla ayuda a corregir los riesgos encontrados?</summary>
+                    <p>El acompañamiento y el alcance se definen según las necesidades de cada proyecto.</p>
+                </details>
+            </div>
+        </section>
+
+        <!-- ENUNCIADO: Contenido de la landing, sección de Testimonios.
+            Enunciado visible: indicadores #testimonial-1, #testimonial-2 y #testimonial-3;
+            sustituir testimonios de ejemplo por los textos oficiales si están en el Anexo A. -->
+        <section class="testimonials section-shell" id="testimonials" aria-labelledby="testimonials-title">
+            <div class="section-heading">
+                <p class="eyebrow">Testimonios</p>
+                <h2 id="testimonials-title">La confianza se construye con resultados.</h2>
+            </div>
+
+            <div class="testimonial-track">
+                <article class="testimonial-card" id="testimonial-1">
+                    <p class="testimonial-card__quote">“Ahora tenemos mayor claridad sobre la calidad de nuestro producto y los riesgos que debemos priorizar.”</p>
+                    <div class="testimonial-card__person">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80" alt="" loading="lazy">
+                        <div><h3>Cliente de Valhalla</h3><p>Equipo de producto</p></div>
+                    </div>
+                </article>
+
+                <article class="testimonial-card" id="testimonial-2">
+                    <p class="testimonial-card__quote">“La auditoría nos permitió tomar decisiones técnicas con más confianza antes del lanzamiento.”</p>
+                    <div class="testimonial-card__person">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80" alt="" loading="lazy">
+                        <div><h3>Cliente de Valhalla</h3><p>Fundador de una pyme</p></div>
+                    </div>
+                </article>
+
+                <article class="testimonial-card" id="testimonial-3">
+                    <p class="testimonial-card__quote">“Pudimos priorizar mejoras de calidad y seguridad con una visión más clara del proyecto.”</p>
+                    <div class="testimonial-card__person">
+                        <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=120&q=80" alt="" loading="lazy">
+                        <div><h3>Cliente de Valhalla</h3><p>Líder de tecnología</p></div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- ENUNCIADO: reemplazar flechas del carrusel por 3 enlaces a IDs.
+                Scroll horizontal y scroll-snap se resuelven con CSS; sin JavaScript. -->
+            <nav class="carousel-indicators" aria-label="Navegación de testimonios">
+                <a href="#testimonial-1" aria-label="Ver testimonio 1"></a>
+                <a href="#testimonial-2" aria-label="Ver testimonio 2"></a>
+                <a href="#testimonial-3" aria-label="Ver testimonio 3"></a>
+            </nav>
+        </section>
+        </main>
