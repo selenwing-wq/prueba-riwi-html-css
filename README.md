@@ -229,3 +229,4 @@ La navegación se realiza mediante enlaces internos de HTML.
 Cada enlace utiliza el atributo `href` con el identificador de la sección correspondiente.
 
 Esto permite mantener toda la información dentro de un único archivo `index.html`, cumpliendo la condición de una landing page de una sola página.
+
