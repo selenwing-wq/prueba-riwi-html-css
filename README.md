@@ -1,4 +1,8 @@
-# Valhalla — Landing Page
+# Proyecto Valhalla — Landing Page
+
+REALIZADO POR: FELIPE JARAMILLO GONZALEZ
+CLAN: CLAN TURING
+COHORTE: 8
 
 Landing page de una sola página para Valhalla, startup de Medellín enfocada en auditar la calidad y seguridad del software de pymes latinoamericanas.
 
@@ -70,7 +74,7 @@ Verificar también anchos de 320px, 375px, 768px, 1024px y 1440px.
 
 - `lang="es"`, charset UTF-8 y viewport.
 - Un `h1` principal y jerarquía de encabezados.
-- Elementos semánticos: `header`, `nav`, `main`, `section`, `article`, `footer`.
+- Elementos semánticos: `header`, `nav`, `main`, `section`, `article`, `2.footer`.
 - Texto alternativo en imágenes informativas.
 - Etiqueta `label` asociada al input del correo.
 - Estados `:focus-visible` y controles nativos.
@@ -286,3 +290,50 @@ Entre ellas:
 
 También se utiliza `scroll-snap` en la sección de testimonios para facilitar el desplazamiento entre tarjetas.
 
+## Decisiones técnicas y compatibilidad en movimiento reducido
+
+El proyecto utiliza elementos semánticos de HTML5 y diferentes recursos de CSS para mejorar la navegación, la comprensión del contenido y la experiencia de los usuarios.
+
+
+
+### 1. Decisiones técnicas
+
+Durante el desarrollo se tomaron las siguientes decisiones:
+
+**Decisión 1. Utilizar etiquetas semánticas en lugar de utilizar solamente div.**
+
+Se eligieron etiquetas como `header`, `nav`, `main`, `section`, `article` y `footer` porque describen la función de cada parte de la página.
+
+Esto permite organizar mejor el HTML y facilita su mantenimiento y comprensión.
+
+**Decisión 2. Utilizar Flexbox y CSS Grid según el tipo de distribución.**
+
+Se utiliza Flexbox cuando los elementos necesitan organizarse principalmente en una fila o columna, como ocurre en la navegación y en la alineación de componentes.
+
+Se utiliza CSS Grid cuando es necesario distribuir varios elementos en filas y columnas, como ocurre en las tarjetas de contenido.
+
+Esta combinación permite crear diseños ordenados y adaptables.
+
+**Decisión 3. Resolver las interacciones sin JavaScript.**
+
+La navegación se implementa mediante enlaces internos que apuntan a identificadores de las secciones.
+
+Las preguntas frecuentes utilizan `details` y `summary`, mientras que los testimonios utilizan enlaces internos y desplazamiento con CSS.
+
+De esta manera se cumplen los requisitos de interacción sin desarrollar JavaScript propio.
+
+### 2. Compatibilidad y movimiento reducido
+
+Se utilizan estilos responsive para adaptar la página a diferentes dispositivos.
+
+También se contempla la preferencia del sistema operativo para reducir animaciones mediante `prefers-reduced-motion`, evitando movimientos innecesarios para los usuarios que tengan activada esta opción.
+
+### 3. Validación del código
+
+Se debe comprobar que el HTML tenga una estructura válida y que los enlaces internos funcionen correctamente.
+
+Para esta revisión se puede utilizar el validador oficial del W3C:
+
+https://validator.w3.org/
+
+La validación permite identificar errores de estructura, etiquetas mal utilizadas y problemas que deben corregirse antes de publicar el proyecto.
