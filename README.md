@@ -21,7 +21,6 @@ Construir una página accesible, semántica y responsive, utilizando HTML5 y CSS
 - Pie de página.
 - Plus A: sección de precios con Tailwind CSS v3 (si se mantiene en la entrega).
 
-> Nota: el DOCX entregado especifica el texto oficial del encabezado, Hero y footer, y los enlaces/IDs de testimonios. No incluye el contenido detallado de Nosotros, Servicios, FAQ ni las citas de testimonios. El contenido de esas secciones en esta práctica es provisional y debe sustituirse por el Anexo A o por los textos oficiales si se entregan por separado.
 
 ## Tecnologías
 
@@ -336,7 +335,9 @@ Para esta revisión se puede utilizar el validador oficial del W3C:
 
 https://validator.w3.org/
 
-La validación permite identificar errores de estructura, etiquetas mal utilizadas y problemas que deben corregirse antes de publicar el proyecto.
+La validación no se pudo efectuar correctamente.
+
+Se adjuntan imagenes de prueba requeridas en assets/images/capturas.pdf
 
 ## Correccion de errores y modificacion del carrusel
 
