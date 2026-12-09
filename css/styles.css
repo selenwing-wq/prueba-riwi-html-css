@@ -1,0 +1,23 @@
+/* =========================================================
+VALHALLA — CSS CORE
+ENUNCIADO: Objetivos específicos / CSS propio, variables,
+Flexbox, Grid y enfoque mobile-first de 320px a 1440px+.
+   ========================================================= */
+
+/* ENUNCIADO: Sistema de diseño obligatorio — tokens. */
+:root {
+    --color-bg: #0D121C;
+    --color-surface: #1C2333;
+    --color-footer: #1E293B;
+    --color-accent: #D6F98A;
+    --color-text: #FFFFFF;
+    --color-muted: #8A93A6;
+    --color-on-accent: #0D121C;
+    --color-error: #FF6B6B;
+
+    --font-main: "Inter", sans-serif;
+    --radius-pill: 999px;
+    --radius-card: 24px;
+    --container-width: 1160px;
+    --section-space: 5rem;
+}
